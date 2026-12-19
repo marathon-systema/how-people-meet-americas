@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the original study of each figure, and this table as where you found it."
+title: "How people meet in the Americas: couples, friendship and loneliness"
+type: dataset
+authors:
+  - name: "HUMANS"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/marathon-systema/how-people-meet-americas"
+url: "https://humansconnections.com/guides/how-couples-meet"

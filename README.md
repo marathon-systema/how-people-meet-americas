@@ -24,6 +24,8 @@ Two small tables, free to use. Each line is one figure, with the country, the ye
 
 Each figure belongs to the study named in its line, with its own terms: cite that study. The selection and the layout of these tables are by HUMANS, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them and say where they come from.
 
+The same two tables on Kaggle, to open in a notebook: [How people meet in the Americas](https://www.kaggle.com/datasets/humansconnections/how-people-meet-in-the-americas).
+
 The same figures, explained in English and in Spanish:
 - [How couples meet today](https://humansconnections.com/guides/how-couples-meet?utm_source=github&utm_medium=data), [Cómo se conocen las parejas hoy](https://humansconnections.com/es/guides/how-couples-meet?utm_source=github&utm_medium=data)
 - [Loneliness and friendship, in figures](https://humansconnections.com/guides/loneliness-and-friendship-figures?utm_source=github&utm_medium=data), [La soledad y la amistad, en cifras](https://humansconnections.com/es/guides/loneliness-and-friendship-figures?utm_source=github&utm_medium=data)
